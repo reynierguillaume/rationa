@@ -113,7 +113,7 @@ footer p+p{margin-top:8px}
       <h1>Votre patrimoine complet, dans votre propre Google&nbsp;Drive.</h1>
       <p class="chapo">Biens locatifs, crédits, placements et budget réunis dans un seul tableau de bord. Sans abonnement, sans connexion à vos comptes bancaires : vos chiffres restent chez vous.</p>
       <div class="ctas">
-        <a class="btn or" href="#inscription">Rejoindre la liste d'attente</a>
+        <a class="btn or" href="https://forms.gle/rxooW96MaRS5Qv2u9" target="_blank" rel="noopener">Rejoindre la liste d'attente</a>
         <a class="btn ghost" href="demo.html">Essayer la démo</a>
       </div>
       <ul class="points">
@@ -203,8 +203,7 @@ footer p+p{margin-top:8px}
       <div class="inscr" id="bloc-inscription">
         <h3>Être prévenu du lancement</h3>
         <p id="texte-inscription">Rationa n'est pas encore en vente. Laissez votre adresse pour être prévenu à la sortie et dire ce qui compte pour vous.</p>
-        <a class="btn or" id="bouton-inscription" href="#inscription" hidden>Rejoindre la liste d'attente</a>
-        <p id="attente-inscription">La liste d'attente ouvre très prochainement.</p>
+        <a class="btn or" id="bouton-inscription" href="https://forms.gle/rxooW96MaRS5Qv2u9" target="_blank" rel="noopener">Rejoindre la liste d'attente</a>
         <p style="font-size:13px">Votre adresse sert uniquement à vous prévenir du lancement. Vous pouvez demander sa suppression à tout moment.</p>
       </div>
     </div>
@@ -227,9 +226,6 @@ footer p+p{margin-top:8px}
 
 <script>
 {
-  // Lien du formulaire d'inscription (Google Forms) : vide tant qu'il n'est pas créé.
-  const FORMULAIRE = 'https://forms.gle/rxooW96MaRS5Qv2u9';
-
   const ico = (d) => `<div class="ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg></div>`;
   const fonctions = [
     ['<path d="M3 3v18h18"/><path d="m7 15 4-4 3 3 5-6"/>', 'Patrimoine net et son évolution', 'Brut, dettes, net, variations sur 1 et 12 mois, photo automatique à chaque fin de mois.'],
@@ -249,12 +245,6 @@ footer p+p{margin-top:8px}
     ['Quelles fonctions sont prévues ensuite ?', 'Opérations récurrentes et trésorerie prévisionnelle, suivi ligne par ligne des placements avec allocation cible, fiches détaillées des biens locatifs, objectifs et projections.'],
   ];
   document.getElementById('faq').innerHTML = faq.map(([q, r]) => `<details><summary>${q}</summary><p>${r}</p></details>`).join('');
-
-  if (FORMULAIRE.startsWith('https://')) {
-    const b = document.getElementById('bouton-inscription');
-    b.href = FORMULAIRE; b.target = '_blank'; b.rel = 'noopener'; b.hidden = false;
-    document.getElementById('attente-inscription').hidden = true;
-  }
 }
 </script>
 </body>
